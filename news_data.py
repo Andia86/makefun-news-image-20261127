@@ -1,0 +1,133 @@
+# News pool for news-image-20261127 — every item verified as Friday
+# 27 November 2026 news at its named source (wire/reputable outlet,
+# first-hand date evidence collected 2026-11-27 morning UTC).
+# 12 lead cards + 40 briefs = 52 items.
+
+CARDS = [
+    # (region, headline, sub, pin lon, pin lat, source)
+    ("EUROPE",
+     "EU budget summit collapses; €1.78tn plan rejected",
+     "Costa's €204bn-cut compromise was refused by the Frugals and the cohesion camp alike. Macron sets a 31 December deadline.",
+     4.35, 50.85, "Euronews, 27 Nov"),
+    ("MIDEAST",
+     "Drone debris kills 2 Italians in Kuwait; Iran denies it",
+     "Debris from intercepted drones also injured two — the month's second such incident. Tehran: a 'pre-cooked recipe' for war.",
+     47.98, 29.38, "Al Jazeera live blog, 27 Nov"),
+    ("MIDEAST",
+     "Israeli strikes kill 10 in Gaza, incl. Hamas official",
+     "A third night of strikes under the ceasefire: deputy minister Khaled Abu Nada killed in Deir al-Balah, seven more elsewhere.",
+     34.3, 31.4, "Dawn (Reuters), 27 Nov"),
+    ("EUROPE",
+     "Russia hits Kyiv with missiles, 113 drones overnight",
+     "Impacts at 20 locations; Kyiv's mayor counts 7 injured in the capital. Zelensky warns a bigger grid strike is coming.",
+     30.52, 50.45, "Manila Times; Times Now, 27 Nov"),
+    ("OCEANIA",
+     "Australia to reserve 20% of LNG for the home market",
+     "Exporters must set aside up to a fifth of output for home supply from 2028. Japan takes some 40% of its LNG from Australia.",
+     149.13, -35.28, "Reuters, 27 Nov"),
+    ("OCEANIA",
+     "NZ final count leaves no bloc with a majority",
+     "National drops to 40 seats; the coalition's 65 and Labour's 58 both fall short of 66. Opportunity's 7 seats hold the balance.",
+     174.78, -41.29, "NZ Herald, 27 Nov"),
+    ("CHINA",
+     "China industrial profits jump 20.1% in October",
+     "Major industrial firms' profits rose 16% year on year in January-October, quickening from 15.5%, official data showed Friday.",
+     116.4, 39.9, "Reuters; Xinhua, 27 Nov"),
+    ("ASIA",
+     "Japan eyes ¥56.3tn five-year defence plan from FY2027",
+     "The $353bn figure is below what defence officials sought, Asahi reports. Minister Katayama: size is not set on scale alone.",
+     139.69, 35.69, "Reuters, 27 Nov"),
+    ("OCEANIA",
+     "Flinders Island fire burns a tenth of the island",
+     "The blaze has burned some 14,700 hectares and at least six homes. AFAC's Friday outlook flags five states and the NT.",
+     147.9, -40.02, "AAP, 27 Nov"),
+    ("AMERICAS",
+     "Black Friday: cautious shoppers, $1tn sales forecast",
+     "Sales are forecast to top $1tn, but 82% of consumers say they are cutting costs; 3.8% inflation drives most of the gain.",
+     -74.0, 40.7, "Reuters, 27 Nov"),
+    ("EUROPE",
+     "IAEA seeks ceasefire to fix Zaporizhzhia power lines",
+     "Both lines to the Russian-held plant are down, the 28th outage since 2022; it runs on diesel. Grossi: 'extremely precarious'.",
+     34.65, 47.5, "Reuters, 27 Nov"),
+    ("SPORT",
+     "NZ 77-1 at lunch on day one of the Christchurch Test",
+     "Latham 42 not out at Hagley Oval after India chose to field; Conway fell lbw for 31 off the session's last ball.",
+     172.62, -43.53, "Reuters, 27 Nov"),
+]
+
+BRIEFS = [
+    ("ASIA", "Tokyo core inflation accelerates to 2.9% in November, a 16-month high"),
+    ("ASIA", "Japan's Senate votes Friday on censuring education minister Seki"),
+    ("ASIA", "Japan approves policy for secondary capitals to operate from 2028"),
+    ("ASIA", "Heavy rain lashes Okinawa, over 70mm in an hour in Higashi"),
+    ("ASIA", "World-first artificial-insemination breeding of an endangered penguin"),
+    ("ASIA", "BOJ urges safeguards against digital-money and AI risks"),
+    ("ASIA", "Two South Korean attack submarines under repair after accidents"),
+    ("ASIA", "South Korea to co-chair ASEAN+3 finance deputies' meeting in 2027"),
+    ("ASIA", "Singapore: ASEAN must answer economic nationalism with integration"),
+    ("ASIA", "India's opposition attacks special Parliament sitting from Nov 30"),
+    ("ASIA", "Indian markets open cautiously; GIFT Nifty signals a soft start"),
+    ("ASIA", "Auckland Council approves a 32-metre Ferris wheel for the waterfront"),
+    ("ASIA", "Bayer to invest €1 billion in China by 2030, centred on Beijing"),
+    ("EUROPE", "Zelensky tells the BBC the US is too focused on the Middle East"),
+    ("EUROPE", "Ukraine claims a night strike on Slavyansk oil refinery in Krasnodar"),
+    ("EUROPE", "Depardieu to stand trial for alleged 2018 rape, Paris court rules"),
+    ("EUROPE", "UK vehicle production rises 4.8% in October, SMMT data show"),
+    ("EUROPE", "Spain campaigns into Sunday's snap election after eight Socialist years"),
+    ("EUROPE", "Japan Tobacco shares rise 2% on Imperial Brands takeover talk"),
+    ("MIDEAST", "Israel destroys five residential buildings in eastern Gaza City"),
+    ("MIDEAST", "Gaza Health Ministry: 19 killed and 48 wounded in 48 hours"),
+    ("AFRICA", "Lagos bus fire kills eight on the Badagry Expressway"),
+    ("AFRICA", "Nigeria's election chief warns sponsors of violence ahead of 2027"),
+    ("AFRICA", "Nigerian opposition leaders to meet Monday to forge a common front"),
+    ("AFRICA", "Costly loans squeeze Nigerian manufacturers, credit down ₦2.88tn"),
+    ("AMERICAS", "Wall Street reopens for a shortened Black Friday session, 1 p.m. close"),
+    ("AMERICAS", "Adobe forecasts $12.9bn in US online Black Friday spending today"),
+    ("AMERICAS", "Musk pledges two SpaceX shares to every child in the US, some $18bn"),
+    ("AMERICAS", "Nvidia tells partners to halt AI server shipments to four SE Asian states"),
+    ("SPORT", "NFL Black Friday game: Broncos at Steelers, 3 p.m. ET on Prime Video"),
+    ("SPORT", "Texas at Texas A&M headlines Black Friday rivalry night"),
+    ("SPORT", "Egg Bowl kicks off the day: Mississippi State at No. 22 Ole Miss"),
+    ("SPORT", "NBA Cup group play ends tonight: Heat at Knicks at the Garden"),
+    ("SPORT", "Lakers at Spurs closes NBA Cup group play in San Antonio"),
+    ("SPORT", "Formula 1's Qatar weekend opens with Friday practice at Lusail"),
+    ("SPORT", "Minnesota Wild host the Colorado Avalanche in NHL Friday action"),
+    ("SCIENCE", "Hubble uncovers a case of missing oxygen in nearby dwarf galaxies"),
+    ("SCIENCE", "New dwarf-planet candidate 2026 ED138 spotted beyond Pluto"),
+    ("SCIENCE", "NASA's Swift telescope is falling back to Earth after 22 years"),
+    ("SCIENCE", "Penguin poo is helping Antarctic snow melt faster, study finds"),
+]
+
+# Reuters global-markets wrap, 27 Nov 2026 (gold omitted: no verified figure).
+MARKETS = [
+    ("BRENT", "$96.14", "-0.4%"),
+    ("WTI", "$85.41", "+2.1%"),
+    ("DOLLAR IDX", "103.8", "+1.8% MO"),
+    ("EUR/USD", "1.0964", "FLAT"),
+    ("USD/JPY", "159.36", "—"),
+    ("GBP/USD", "1.3099", "—"),
+    ("US 10Y", "4.892%", "+4BP"),
+    ("NIKKEI", "+0.7%", "FRI"),
+    ("KOSPI", "+2.0%", "FRI"),
+    ("S&P FUT", "+0.8%", "—"),
+    ("NASDAQ FUT", "+1.0%", "—"),
+]
+
+TIMELINE = [
+    ("00:06", "UK vehicle production rises 4.8% in October (Reuters)"),
+    ("00:20", "New Zealand 77-1 at lunch in the Christchurch Test (Reuters)"),
+    ("00:29", "EU budget summit ends without a deal (Euronews)"),
+    ("00:31", "Lagos bus fire kills eight (Punch)"),
+    ("00:58", "Hubble finds missing oxygen in dwarf galaxies (NASA)"),
+    ("01:01", "Israel destroys five Gaza City buildings (TRT World)"),
+    ("01:24", "NASA's Swift observatory is falling to Earth (BBC)"),
+    ("02:05", "Dwarf-planet candidate 2026 ED138 spotted (BBC)"),
+]
+
+LEFT_OUT = ("Europa League matchday 5 results (Thu) · Shenzhou-24 launch with the first "
+            "Pakistani astronaut (Wed) · US tariffs proposed on 14 trading partners (Wed) · "
+            "Bank of Korea raises rates to 3.25% (Thu) · Eagles' Thanksgiving comeback over "
+            "the Cowboys (Thu) · Sarkozy ordered to stand trial (Tue)")
+
+SOURCES_LINE = ("Sources: Reuters · BBC · Euronews · Al Jazeera · Kyodo · Yonhap · Xinhua · "
+                "AAP · NZ Herald · Punch · TRT World · NASA · Dawn · ESPN — all dated Fri 27 Nov 2026.")
