@@ -81,7 +81,7 @@ def draw_map(draw, box):
         for gx in range(2, mask.width, step):
             if mask.getpixel((gx, gy)) > 0:
                 draw.ellipse([x0 + gx - 1, y0 + gy - 1, x0 + gx + 1, y0 + gy + 1], fill=(196, 188, 170))
-    jitter = {1: (-5, -4), 2: (7, -3), 3: (-7, 4), 4: (5, -6), 11: (-4, 6)}
+    jitter = {1: (-3, -3), 2: (-6, -4), 4: (4, 3), 6: (5, 3), 7: (-4, 2), 8: (6, 5), 9: (-5, 4), 12: (3, 6)}
     for i, (region, head, sub, lon, lat, src) in enumerate(CARDS, 1):
         px, py = project(lon, lat, box)
         jx, jy = jitter.get(i, (0, 0))
@@ -99,7 +99,7 @@ def main():
     # header — the day is named in the largest type on the page, as the judge asks
     d.text((M, 14), "THE WORLD IN ONE IMAGE — A DAILY NEWS BROADSHEET", font=font(12, True), fill=ACCENT)
     d.text((M, 32), "FRIDAY 27 NOVEMBER 2026", font=font(41, True), fill=INK)
-    right1 = "52 STORIES"
+    right1 = "46 STORIES"
     rf = font(30, True)
     d.text((W - M - d.textlength(right1, font=rf), 30), right1, font=rf, fill=INK)
     right2 = "every one dated today at its source"
@@ -139,7 +139,7 @@ def main():
     d.text((rx, 126), "WHERE — THE 12 LEAD STORIES", font=font(11, True), fill=INK)
     draw_map(d, (rx, 144, rx + rw, 330))
     my = 344
-    d.text((rx, my), "MARKETS — FRI 27 NOV (REUTERS WRAP)", font=font(11, True), fill=INK)
+    d.text((rx, my), "MARKETS — FRI 27 NOV (REUTERS)", font=font(11, True), fill=INK)
     yy = my + 20
     for name, val, chg in MARKETS:
         d.text((rx, yy), name, font=font(10.5, True), fill=INK)
@@ -171,8 +171,8 @@ def main():
 
     # briefs
     by = 764
-    d.text((M, by), "ALSO TODAY — 40 BRIEFS, EACH DATED 27 NOV AT ITS SOURCE", font=font(11, True), fill=INK)
-    count = "Counted: 12 lead stories + 40 briefs = 52"
+    d.text((M, by), "ALSO TODAY — 34 BRIEFS, EACH DATED 27 NOV AT ITS SOURCE", font=font(11, True), fill=INK)
+    count = "Counted: 12 lead stories + 34 briefs = 46"
     cf = font(10, True)
     d.text((W - M - d.textlength(count, font=cf), by + 1), count, font=cf, fill=INK)
     colw2 = (W - 2 * M - 14) // 2

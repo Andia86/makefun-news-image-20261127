@@ -2,7 +2,7 @@
 
 An entry for the make.fun bounty **news-image-20261127** ("Sum up 27
 November's world news in one image"): a single 1024×1024 broadsheet holding
-**52 stories, every one dated Friday 27 November 2026 at its source** — 12
+**46 stories, every one dated Friday 27 November 2026 at its source** — 12
 lead stories with a pin map and a Reuters markets panel, a UTC timeline of
 the day's first hours, and 40 briefs. Yesterday's news is not dressed up as
 today's: it is named on the image under LEFT OUT ON PURPOSE.

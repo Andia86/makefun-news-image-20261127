@@ -1,7 +1,8 @@
 # News pool for news-image-20261127 — every item verified as Friday
 # 27 November 2026 news at its named source (wire/reputable outlet,
-# first-hand date evidence collected 2026-11-27 morning UTC).
-# 12 lead cards + 40 briefs = 52 items.
+# first-hand date evidence), then passed by an independent audit that
+# killed 2 cards, 13 briefs and 4 timeline slots as Thursday-or-older
+# news. 12 lead cards + 34 briefs = 46 items.
 
 CARDS = [
     # (region, headline, sub, pin lon, pin lat, source)
@@ -9,18 +10,18 @@ CARDS = [
      "EU budget summit collapses; €1.78tn plan rejected",
      "Costa's €204bn-cut compromise was refused by the Frugals and the cohesion camp alike. Macron sets a 31 December deadline.",
      4.35, 50.85, "Euronews, 27 Nov"),
-    ("MIDEAST",
-     "Drone debris kills 2 Italians in Kuwait; Iran denies it",
-     "Debris from intercepted drones also injured two — the month's second such incident. Tehran: a 'pre-cooked recipe' for war.",
-     47.98, 29.38, "Al Jazeera live blog, 27 Nov"),
+    ("ASIA",
+     "Tokyo core inflation hits 2.9%, a 16-month high",
+     "November's 2.9% print, released Friday, strengthens expectations the Bank of Japan could raise rates as early as next month.",
+     139.69, 35.69, "Reuters, 27 Nov"),
     ("MIDEAST",
      "Israeli strikes kill 10 in Gaza, incl. Hamas official",
      "A third night of strikes under the ceasefire: deputy minister Khaled Abu Nada killed in Deir al-Balah, seven more elsewhere.",
      34.3, 31.4, "Dawn (Reuters), 27 Nov"),
     ("EUROPE",
-     "Russia hits Kyiv with missiles, 113 drones overnight",
-     "Impacts at 20 locations; Kyiv's mayor counts 7 injured in the capital. Zelensky warns a bigger grid strike is coming.",
-     30.52, 50.45, "Manila Times; Times Now, 27 Nov"),
+     "UK vehicle production rises 4.8% in October",
+     "Car output +6.2% to 61,746, a third straight monthly rise after the JLR cyber shutdown. Exports were 82.6% of output.",
+     -0.12, 51.5, "Reuters, 27 Nov"),
     ("OCEANIA",
      "Australia to reserve 20% of LNG for the home market",
      "Exporters must set aside up to a fifth of output for home supply from 2028. Japan takes some 40% of its LNG from Australia.",
@@ -56,11 +57,8 @@ CARDS = [
 ]
 
 BRIEFS = [
-    ("ASIA", "Tokyo core inflation accelerates to 2.9% in November, a 16-month high"),
     ("ASIA", "Japan's Senate votes Friday on censuring education minister Seki"),
-    ("ASIA", "Japan approves policy for secondary capitals to operate from 2028"),
     ("ASIA", "Heavy rain lashes Okinawa, over 70mm in an hour in Higashi"),
-    ("ASIA", "World-first artificial-insemination breeding of an endangered penguin"),
     ("ASIA", "BOJ urges safeguards against digital-money and AI risks"),
     ("ASIA", "Two South Korean attack submarines under repair after accidents"),
     ("ASIA", "South Korea to co-chair ASEAN+3 finance deputies' meeting in 2027"),
@@ -68,23 +66,23 @@ BRIEFS = [
     ("ASIA", "India's opposition attacks special Parliament sitting from Nov 30"),
     ("ASIA", "Indian markets open cautiously; GIFT Nifty signals a soft start"),
     ("ASIA", "Auckland Council approves a 32-metre Ferris wheel for the waterfront"),
-    ("ASIA", "Bayer to invest €1 billion in China by 2030, centred on Beijing"),
+    ("ASIA", "Philippines posts a record $6.95bn trade deficit for October"),
+    ("ASIA", "Korean small firms' output falls; new business starts drop 15.9%"),
+    ("ASIA", "Banned Awami League's two-day nationwide shutdown begins in Bangladesh"),
+    ("ASIA", "Islamabad observes a Friday local holiday; essential services exempt"),
+    ("ASIA", "Korean listed firms warn governance rules risk shrinking the market"),
+    ("OCEANIA", "Rocket Lab's Electron puts Synspective's 14th StriX satellite in orbit"),
+    ("OCEANIA", "Sandpapergate forum will make no findings against anyone, CA says"),
+    ("OCEANIA", "Cam Smith fires a 64 to surge into Australian PGA contention"),
     ("EUROPE", "Zelensky tells the BBC the US is too focused on the Middle East"),
-    ("EUROPE", "Ukraine claims a night strike on Slavyansk oil refinery in Krasnodar"),
-    ("EUROPE", "Depardieu to stand trial for alleged 2018 rape, Paris court rules"),
-    ("EUROPE", "UK vehicle production rises 4.8% in October, SMMT data show"),
-    ("EUROPE", "Spain campaigns into Sunday's snap election after eight Socialist years"),
+    ("EUROPE", "Spain's election campaign closes at midnight ahead of Sunday's vote"),
     ("EUROPE", "Japan Tobacco shares rise 2% on Imperial Brands takeover talk"),
     ("MIDEAST", "Israel destroys five residential buildings in eastern Gaza City"),
-    ("MIDEAST", "Gaza Health Ministry: 19 killed and 48 wounded in 48 hours"),
-    ("AFRICA", "Lagos bus fire kills eight on the Badagry Expressway"),
     ("AFRICA", "Nigeria's election chief warns sponsors of violence ahead of 2027"),
     ("AFRICA", "Nigerian opposition leaders to meet Monday to forge a common front"),
     ("AFRICA", "Costly loans squeeze Nigerian manufacturers, credit down ₦2.88tn"),
     ("AMERICAS", "Wall Street reopens for a shortened Black Friday session, 1 p.m. close"),
-    ("AMERICAS", "Adobe forecasts $12.9bn in US online Black Friday spending today"),
     ("AMERICAS", "Musk pledges two SpaceX shares to every child in the US, some $18bn"),
-    ("AMERICAS", "Nvidia tells partners to halt AI server shipments to four SE Asian states"),
     ("SPORT", "NFL Black Friday game: Broncos at Steelers, 3 p.m. ET on Prime Video"),
     ("SPORT", "Texas at Texas A&M headlines Black Friday rivalry night"),
     ("SPORT", "Egg Bowl kicks off the day: Mississippi State at No. 22 Ole Miss"),
@@ -92,20 +90,17 @@ BRIEFS = [
     ("SPORT", "Lakers at Spurs closes NBA Cup group play in San Antonio"),
     ("SPORT", "Formula 1's Qatar weekend opens with Friday practice at Lusail"),
     ("SPORT", "Minnesota Wild host the Colorado Avalanche in NHL Friday action"),
-    ("SCIENCE", "Hubble uncovers a case of missing oxygen in nearby dwarf galaxies"),
-    ("SCIENCE", "New dwarf-planet candidate 2026 ED138 spotted beyond Pluto"),
-    ("SCIENCE", "NASA's Swift telescope is falling back to Earth after 22 years"),
-    ("SCIENCE", "Penguin poo is helping Antarctic snow melt faster, study finds"),
+    ("SPORT", "Davis Cup semi-final: Italy face Czechia in Bologna on Friday"),
 ]
 
-# Reuters global-markets wrap, 27 Nov 2026 (gold omitted: no verified figure).
+# Reuters, Friday 27 Nov 2026 (global-markets wrap + the same morning's
+# dollar and oil files). Gold omitted: no figure verified at source.
 MARKETS = [
     ("BRENT", "$96.14", "-0.4%"),
     ("WTI", "$85.41", "+2.1%"),
     ("DOLLAR IDX", "103.8", "+1.8% MO"),
     ("EUR/USD", "1.0964", "FLAT"),
     ("USD/JPY", "159.36", "—"),
-    ("GBP/USD", "1.3099", "—"),
     ("US 10Y", "4.892%", "+4BP"),
     ("NIKKEI", "+0.7%", "FRI"),
     ("KOSPI", "+2.0%", "FRI"),
@@ -115,13 +110,13 @@ MARKETS = [
 
 TIMELINE = [
     ("00:06", "UK vehicle production rises 4.8% in October (Reuters)"),
+    ("00:15", "Rocket Lab's Electron lifts off from Mahia, NZ (GlobeNewswire)"),
     ("00:20", "New Zealand 77-1 at lunch in the Christchurch Test (Reuters)"),
+    ("00:22", "Flinders Island fire burns a tenth of the island (AAP)"),
     ("00:29", "EU budget summit ends without a deal (Euronews)"),
-    ("00:31", "Lagos bus fire kills eight (Punch)"),
-    ("00:58", "Hubble finds missing oxygen in dwarf galaxies (NASA)"),
-    ("01:01", "Israel destroys five Gaza City buildings (TRT World)"),
-    ("01:24", "NASA's Swift observatory is falling to Earth (BBC)"),
-    ("02:05", "Dwarf-planet candidate 2026 ED138 spotted (BBC)"),
+    ("01:00", "NZ final count leaves no bloc with a majority (NZ Herald)"),
+    ("01:40", "Brent holds near $96.19 as Hormuz attacks bite (Reuters)"),
+    ("01:51", "Philippines posts a record $6.95bn trade deficit (Reuters)"),
 ]
 
 LEFT_OUT = ("Europa League matchday 5 results (Thu) · Shenzhou-24 launch with the first "
